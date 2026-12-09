@@ -1,0 +1,38 @@
+Imagenes que usa data.sql. Deja cada archivo en backend/media/videojuegos/ con EXACTAMENTE este nombre.
+Si tu imagen es .jpg (u otra extension), renombrala a la extension indicada o cambia el nombre en data.sql.
+
+Elden Ring                                    <- EldenRing.png
+Minecraft                                     <- Minecraft.avif
+Fortnite                                      <- Fortnite.png
+Beat Saber                                    <- BeatSaber.png
+Stardew Valley                                <- StardewValley.png
+Cyberpunk 2077                                <- Cyberpunk2077.png
+Hades                                         <- Hades.png
+Genshin Impact                                <- GenshinImpact.png
+Call of Duty: Modern Warfare III              <- CallofDutyModernWarfareIII.png
+EA Sports FC 25                               <- EASportsFC25.png
+Hollow Knight                                 <- HollowKnight.png
+Half-Life: Alyx                               <- HalfLifeAlyx.png
+Dead Cells                                    <- DeadCells.png
+Diablo IV                                     <- DiabloIV.png
+Apex Legends                                  <- ApexLegends.png
+God of War                                    <- GodOfWar.avif
+Marvel's Spider-Man Remastered                <- MarvelsSpiderManRemastered.png
+Horizon Zero Dawn                             <- HorizonZeroDawn.png
+The Last of Us Part I                         <- TheLastofUsPartI.png
+Ratchet & Clank: Rift Apart                   <- RatchetClankRiftApart.png
+Halo Infinite                                 <- HaloInfinite.png
+Forza Horizon 5                               <- ForzaHorizon5.png
+Gears 5                                       <- Gears5.png
+Starfield                                     <- Starfield.png
+The Legend of Zelda: Breath of the Wild       <- TheLegendofZeldaBreathoftheWild.png
+Super Mario Odyssey                           <- SuperMarioOdyssey.png
+Mario Kart 8 Deluxe                           <- MarioKart8Deluxe.png
+Animal Crossing: New Horizons                 <- AnimalCrossingNewHorizons.png
+Splatoon 3                                    <- Splatoon3.png
+Metroid Dread                                 <- MetroidDread.png
+Bloodborne                                    <- Bloodborne.png
+Astro Bot                                     <- AstroBot.png
+Horizon Call of the Mountain                  <- HorizonCalloftheMountain.png
+Sneaky Sasquatch                              <- SneakySasquatch.png
+Oceanhorn 2: Knights of the Lost Realm        <- Oceanhorn2KnightsoftheLostRealm.png
