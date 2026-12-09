@@ -1,0 +1,41 @@
+.formulario-caja {
+    max-width: 420px;
+    margin: 40px auto;
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 30px;
+}
+.formulario-caja.ancho { max-width: 760px; }
+.formulario-caja h1, .formulario-caja h2 { margin-top: 0; }
+.formulario-caja label { display: block; margin: 14px 0 6px; color: #94a3b8; font-size: 14px; }
+.formulario-caja input[type=text], .formulario-caja input[type=password], .formulario-caja input[type=email],
+.formulario-caja input[type=number], .formulario-caja textarea, .formulario-caja select {
+    width: 100%; background-color: #0f172a; color: #f1f5f9; border: 1px solid #334155;
+    border-radius: 8px; padding: 10px; font-size: 15px;
+}
+.formulario-caja input[name=username] { width: 100%; background-color: #0f172a; color: #f1f5f9; border: 1px solid #334155; border-radius: 8px; padding: 10px; }
+.boton { margin-top: 20px; background-color: #818cf8; color: #0f172a; border: none; border-radius: 8px; padding: 10px 20px; font-weight: bold; }
+.boton.secundario { background-color: #334155; color: #f1f5f9; }
+.fila-botones { display: flex; gap: 10px; }
+.mensaje-error { color: #f87171; }
+.mensaje-ok { color: #4ade80; }
+.cambiar-modo { color: #818cf8; cursor: pointer; text-align: center; }
+.checks { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.check { display: flex !important; align-items: center; gap: 5px; margin: 0 !important; color: #f1f5f9 !important; }
+.contenedor-admin { max-width: 1000px; margin: auto; padding: 30px 40px; }
+.tabla { width: 100%; border-collapse: collapse; margin-top: 30px; }
+.tabla th, .tabla td { text-align: left; padding: 10px; border-bottom: 1px solid #334155; }
+.tabla img { border-radius: 6px; display: block; }
+.acciones button { margin-right: 6px; background: #334155; color: #f1f5f9; border: none; border-radius: 6px; padding: 6px 10px; }
+.acciones button.peligro { background: #7f1d1d; }
+
+
+.tabs-admin { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+.tabs-admin button {
+    background: var(--panel); color: var(--texto-suave); border: 1px solid var(--borde);
+    border-radius: 10px; padding: 9px 18px; font-weight: 600;
+}
+.tabs-admin button.activa { color: #fff; border-color: var(--acento); background: rgba(129, 140, 248, 0.2); }
+.ayuda { color: var(--texto-suave); font-size: 13px; margin: 6px 0 0; }
+.formulario-caja.ancho { margin-left: 0; margin-right: 0; max-width: 100%; }

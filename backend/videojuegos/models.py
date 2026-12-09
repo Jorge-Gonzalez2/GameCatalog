@@ -1,5 +1,7 @@
 from django.db import models
 
+from .validators import validar_imagen, validar_nombre
+
 
 class Dispositivo(models.Model):
 
@@ -13,6 +15,9 @@ class Dispositivo(models.Model):
 
     nombre = models.CharField(max_length=100, unique=True)
     categoria = models.CharField(max_length=20, choices=CATEGORIAS)
+    # Fabricante (Sony, Microsoft, Nintendo...). Obligatorio para consolas:
+    # permite validar la regla "Exclusivo de consola".
+    marca = models.CharField(max_length=50, blank=True)
 
     def __str__(self):
         return self.nombre
@@ -57,9 +62,9 @@ class Disponibilidad(models.Model):
 
 class Videojuego(models.Model):
 
-    nombre = models.CharField(max_length=150)
+    nombre = models.CharField(max_length=150, validators=[validar_nombre])
     descripcion = models.TextField()
-    imagen = models.ImageField(upload_to='videojuegos/')
+    imagen = models.ImageField(upload_to='videojuegos/', validators=[validar_imagen])
 
     dispositivos = models.ManyToManyField(Dispositivo)
     distribuciones = models.ManyToManyField(Distribucion, blank=True)

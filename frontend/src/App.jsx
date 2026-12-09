@@ -1,20 +1,31 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
+import Navbar from './components/navbar';
 import Catalogo from './components/catalogo';
-import Navbar from './components/Navbar';
-function App() {
-    const [mensaje, setMensaje] = useState('');
+import Login from './components/login';
+import Administracion from './components/administracion';
+import { obtenerSesion, cerrarSesion } from './api';
 
-    useEffect(() => {
-        fetch('http://127.0.0.1:8000/api/prueba/')
-            .then(respuesta => respuesta.json())
-            .then(datos => setMensaje(datos.mensaje))
-            .catch(() => setMensaje('Error de conexión'));
-    }, []);
+function App() {
+    const [vista, setVista] = useState('inicio'); // inicio | login | admin
+    const [sesion, setSesion] = useState(obtenerSesion());
+
+    const salir = () => {
+        cerrarSesion();
+        setSesion(null);
+        setVista('inicio');
+    };
+
+    const alIniciarSesion = () => {
+        setSesion(obtenerSesion());
+        setVista('inicio');
+    };
 
     return (
         <div>
-          <Navbar/>
-          <Catalogo/>
+            <Navbar vista={vista} setVista={setVista} sesion={sesion} salir={salir} />
+            {vista === 'inicio' && <Catalogo />}
+            {vista === 'login' && <Login alIniciarSesion={alIniciarSesion} />}
+            {vista === 'admin' && <Administracion sesion={sesion} />}
         </div>
     );
 }

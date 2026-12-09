@@ -1,18 +1,34 @@
+from django.urls import path
 from rest_framework.routers import DefaultRouter
+from rest_framework_simplejwt.views import TokenRefreshView
+
 from .views import (
     VideojuegoViewSet,
-    DispositivoViewSet,
-    DistribucionViewSet,
+    DispositivoList,
+    DispositivoDetail,
+    DistribucionList,
+    DistribucionDetail,
     ServicioViewSet,
-    DisponibilidadViewSet
+    DisponibilidadViewSet,
+    LoginView,
+    RegistroView,
+    PlataformasView,
+    prueba,
 )
 
 router = DefaultRouter()
+router.register('videojuegos', VideojuegoViewSet, basename='videojuego')
+router.register('servicios', ServicioViewSet, basename='servicio')
+router.register('disponibilidades', DisponibilidadViewSet, basename='disponibilidad')
 
-router.register('videojuegos', VideojuegoViewSet)
-router.register('dispositivos', DispositivoViewSet)
-router.register('distribuciones', DistribucionViewSet)
-router.register('servicios', ServicioViewSet)
-router.register('disponibilidades', DisponibilidadViewSet)
-
-urlpatterns = router.urls
+urlpatterns = [
+    path('prueba/', prueba),
+    path('plataformas/', PlataformasView.as_view(), name='plataformas'),
+    path('auth/login/', LoginView.as_view(), name='login'),
+    path('auth/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
+    path('auth/registro/', RegistroView.as_view(), name='registro'),
+    path('dispositivos/', DispositivoList.as_view(), name='dispositivo-list'),
+    path('dispositivos/<int:pk>/', DispositivoDetail.as_view(), name='dispositivo-detail'),
+    path('distribuciones/', DistribucionList.as_view(), name='distribucion-list'),
+    path('distribuciones/<int:pk>/', DistribucionDetail.as_view(), name='distribucion-detail'),
+] + router.urls

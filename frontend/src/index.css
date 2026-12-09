@@ -1,12 +1,29 @@
+:root {
+    --fondo: #0b1120;
+    --panel: #151e32;
+    --panel-2: #1e293b;
+    --borde: #2a3750;
+    --texto: #f1f5f9;
+    --texto-suave: #94a3b8;
+    --acento: #818cf8;
+
+    /* Colores del diagrama del Anexo 1 */
+    --azul: #3b82f6;      /* dispositivos / multiplataforma */
+    --verde: #22c55e;     /* distribución digital / exclusivo de consola */
+    --morado: #a855f7;    /* servicios y nube / exclusivo total */
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #0f172a;
-    color: #f1f5f9;
+    font-family: 'Segoe UI', system-ui, Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 10% -10%, #1b2550 0%, transparent 60%), var(--fondo);
+    background-attachment: fixed;
+    color: var(--texto);
+    min-height: 100vh;
 }
 
 a {
@@ -16,4 +33,5 @@ a {
 
 button {
     cursor: pointer;
+    font-family: inherit;
 }

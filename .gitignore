@@ -1,0 +1,16 @@
+# Entornos y dependencias (no se suben)
+entorno/
+venv/
+.venv/
+node_modules/
+
+# Archivos generados
+__pycache__/
+*.pyc
+frontend/dist/
+.vscode/
+
+# Base SQLite antigua (ahora se usa MariaDB/MySQL)
+db.sqlite3
+
+# OJO: backend/media/ SÍ se sube (contiene las portadas de los juegos)
