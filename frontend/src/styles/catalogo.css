@@ -1,0 +1,50 @@
+.contenedor-catalogo {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+}
+
+.contenedor-catalogo h1 {
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.filtros {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filtros input,
+.filtros select {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+.filtros input {
+    flex: 1;
+}
+
+.filtros input:focus,
+.filtros select:focus {
+    border-color: #818cf8;
+}
+
+.filtros input::placeholder {
+    color: #94a3b8;
+}
